@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 22px;
+}
+
+body{
+    min-height: 100vh;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1rem;
+    border-right: 1px solid #333;
+    border-left: 1px solid #333;          
+}
+
+h1, h2, h3 {
+    text-align: center;
+}
+
+th, td, caption {
+    border: 1px solid #333;
+    font-family:'Courier New', Courier, monospace;
+    border-collapse: separate;
+    padding: 0.5rem;
+} 
+
+.table, .menu {
+    display: flex;
+    justify-content: center;
+}
+
+ul{
+    text-align: center;
+    list-style-type: none;
+}
+
+figure{
+    text-align: center;
+}
+
+a{
+    color: rgb(41, 41, 85);
+}
+
+a:visited {
+    color: rgb(116, 30, 116);
+}
+
+a:hover, a:focus {
+    color: rgb(42, 45, 94);
+    cursor: pointer;
+}
+
+
+
+a:active {
+    color: red;
+}
